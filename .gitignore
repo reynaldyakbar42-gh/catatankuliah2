@@ -1,0 +1,27 @@
+# Built application files
+*.apk
+*.aar
+*.apks
+*.dex
+
+# Files for LINT
+lint/output/
+
+# Project files
+*.iml
+.gradle
+/local.properties
+.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Keystore files
+*.jks
+*.keystore
+
+# External native build output
+.externalNativeBuild/
+.cxx/
